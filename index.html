@@ -726,13 +726,14 @@
       // 部署配置区（上线前修改此处即可让所有扫码手机自动连上同一个实时后端）
       // backendMode: 'local'（本地演示） | 'supabase'（Supabase Realtime） | 'custom'（自建 Node+WS）
       // =========================================================================
-      const APP_CONFIG = {
-        backendMode: 'local',
-        supabaseUrl: '',
-        supabaseAnonKey: '',
-        apiBaseUrl: '',
-        localHostPasscode: 'EIE2026',
-        rateLimitSeconds: 5
+       const APP_CONFIG = {
+  backendMode: 'supabase',
+  supabaseUrl: 'https://ohrwvjgjnzrvonnsdkeh.supabase.co/rest/v1/',
+  supabaseAnonKey: 'sb_publishable_UsUNdPX8-M23MGrjlYw-Kg_vAtzYJBb',
+  apiBaseUrl: '',
+  localHostPasscode: 'EIE2026',
+  rateLimitSeconds: 5
+};
       };
 
       const STORAGE_KEY = 'eie_two_round_danmaku_v5';
